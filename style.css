@@ -34,9 +34,10 @@ body {
 main {
   display: flex;
   flex-direction: column;
+  width: min(1100px, 100% - 2rem);
   margin-block-start: 4rem;
   margin-block-end: 1rem;
-  margin-inline: 1rem; /* left & right */
+  margin-inline: auto;
 }
 .card {
   display: flex;
@@ -122,7 +123,8 @@ footer a:hover {
   }
   main {
     flex-direction: row;
-    margin-inline: clamp(1rem, calc(100vw - 760px), 30%);
+    align-items: stretch;
+    /* margin-inline: clamp(1rem, calc(100vw - 760px), 30%); */
   }
   .sedan {
     border-bottom-left-radius: 10px;
